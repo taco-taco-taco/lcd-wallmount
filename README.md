@@ -1,3 +1,11 @@
+Fork: All the real work was done by original author, I just had AI make 3 simple changes:
+
+1. Change to rear mounting with M3 threaded inserts
+2. add drill template
+3. move all documentation to each setting so you dont have to jump around
+
+Original below------------------------------------------------------------------------------
+
 Unibezel is a tough, parametric bezel suitable for mounting a touchscreen on to
 any wall. It has vents for passive cooling, holes for screws and cut-outs for
 cabling. It is an evolution of my last [Amazon fire tablet mounting

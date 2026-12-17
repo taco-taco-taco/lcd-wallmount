@@ -1,8 +1,9 @@
-Fork: All the real work was done by original author, I just had AI make 3 simple changes:
+Fork: All the real work was done by original author, I just had AI make 4 simple changes:
 
 1. Change to rear mounting with M3 threaded inserts
 2. add drill template
-3. move all documentation to each setting so you dont have to jump around
+3. make cable cutouts selectable
+4. move all documentation to each setting so you dont have to jump around
 
 Original below------------------------------------------------------------------------------
 
